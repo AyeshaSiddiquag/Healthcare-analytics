@@ -1,0 +1,77 @@
+{
+  "timestamp": "2026-12-11T17:01:47.771949",
+  "bed_analysis": {
+    "total_beds_required": 56,
+    "average_occupancy": 34.5,
+    "occupancy_rate_pct": 61.61,
+    "peak_occupancy": 56,
+    "peak_date": "2026-06-08",
+    "min_occupancy": 1,
+    "std_dev_occupancy": 8.95
+  },
+  "admission_analysis": {
+    "total_admissions": 2000,
+    "average_daily_admissions": 5.5,
+    "busiest_day": "Sunday",
+    "admissions_on_busiest_day": 302,
+    "admissions_by_day": {
+      "Monday": 288,
+      "Tuesday": 259,
+      "Wednesday": 269,
+      "Thursday": 301,
+      "Friday": 293,
+      "Saturday": 288,
+      "Sunday": 302
+    },
+    "admission_std_dev": 16.1
+  },
+  "los_analysis": {
+    "average_los_days": 6.49,
+    "median_los_days": 6,
+    "std_dev_los": 3.5,
+    "max_los_days": 28,
+    "min_los_days": 1,
+    "avg_los_readmitted_patients": 7.25,
+    "avg_los_non_readmitted_patients": 6.38,
+    "los_by_top_diagnoses": {
+      "mean": {
+        "Cancer": 7.12,
+        "Arthritis": 7.05,
+        "Sepsis": 6.71,
+        "Hypertension": 6.66,
+        "Kidney Disease": 6.5
+      },
+      "count": {
+        "Cancer": 194,
+        "Arthritis": 173,
+        "Sepsis": 176,
+        "Hypertension": 181,
+        "Kidney Disease": 154
+      }
+    },
+    "los_by_age_group": {
+      "mean": {
+        "<30": 6.09,
+        "30-50": 6.58,
+        "50-70": 6.4,
+        "70+": 6.59
+      },
+      "count": {
+        "<30": 43,
+        "30-50": 410,
+        "50-70": 960,
+        "70+": 586
+      }
+    }
+  },
+  "staffing_recommendations": {
+    "recommended_total_nurses": 19,
+    "nurses_per_shift": 7,
+    "recommended_total_physicians": 6,
+    "physicians_per_shift": 2,
+    "recommended_support_staff": 23,
+    "support_per_shift": 8,
+    "basis": "Standard hospital ratios with safety buffers",
+    "staffing_efficiency_ratio": 9.5
+  }
+}

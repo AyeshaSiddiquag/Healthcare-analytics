@@ -1,0 +1,111 @@
+{
+  "timestamp": "2026-12-11T17:00:26.659799",
+  "model_performance": {
+    "logistic_regression": {
+      "accuracy": 0.88,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.6013849431818183,
+      "confusion_matrix": [
+        [
+          352,
+          0
+        ],
+        [
+          48,
+          0
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 0.88,
+          "recall": 1.0,
+          "f1-score": 0.9361702127659575,
+          "support": 352.0
+        },
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 48.0
+        },
+        "accuracy": 0.88,
+        "macro avg": {
+          "precision": 0.44,
+          "recall": 0.5,
+          "f1-score": 0.46808510638297873,
+          "support": 400.0
+        },
+        "weighted avg": {
+          "precision": 0.7744,
+          "recall": 0.88,
+          "f1-score": 0.8238297872340425,
+          "support": 400.0
+        }
+      }
+    },
+    "random_forest": {
+      "accuracy": 0.88,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.5938683712121213,
+      "confusion_matrix": [
+        [
+          352,
+          0
+        ],
+        [
+          48,
+          0
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 0.88,
+          "recall": 1.0,
+          "f1-score": 0.9361702127659575,
+          "support": 352.0
+        },
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 48.0
+        },
+        "accuracy": 0.88,
+        "macro avg": {
+          "precision": 0.44,
+          "recall": 0.5,
+          "f1-score": 0.46808510638297873,
+          "support": 400.0
+        },
+        "weighted avg": {
+          "precision": 0.7744,
+          "recall": 0.88,
+          "f1-score": 0.8238297872340425,
+          "support": 400.0
+        }
+      }
+    }
+  },
+  "feature_importance": {
+    "random_forest": {
+      "age": 0.11171005674753377,
+      "length_of_stay": 0.07245605145519567,
+      "hospital_charges": 0.119078438956176,
+      "num_comorbidities": 0.0438056501729228,
+      "num_medications": 0.05589727096819242,
+      "previous_hospitalizations": 0.039349598137485536,
+      "systolic_bp_admission": 0.10296244122426704,
+      "heart_rate_admission": 0.09372989774533849,
+      "hemoglobin_g_dl": 0.1039604521614705,
+      "creatinine_mg_dl": 0.08344182193701227,
+      "gender": 0.016684508912565135,
+      "primary_diagnosis": 0.06567341528725579,
+      "department": 0.054424875807471025,
+      "insurance_type": 0.03682552048711357
+    }
+  }
+}
